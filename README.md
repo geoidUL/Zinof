@@ -1,7 +1,7 @@
 <div align="center">
 
 # ✦ Z I N O F
-### Cosmic live wallpapers for KDE Plasma 6
+### Cosmic live wallpapers for KDE Plasma
 
 **Bring a little universe to your desktop.**
 
@@ -18,7 +18,7 @@
 
 ## 🌌 About Zinof
 
-**Zinof** is a live-wallpaper experience for **KDE Plasma 6**. It combines a native Plasma wallpaper plugin with a lightweight desktop manager, giving you animated procedural scenes and a simple way to add your own media.
+**Zinof** is a live-wallpaper experience for **KDE Plasma **. It combines a native Plasma wallpaper plugin with a lightweight desktop manager, giving you animated procedural scenes and a simple way to add your own media.
 
 The wallpaper is hosted by Plasma itself. The Zinof manager is only needed when you want to browse scenes, import media, or change settings — close the manager and its process exits. There is no system-tray resident and no manager auto-start entry.
 
